@@ -17,7 +17,7 @@ Sorting by 1 or multiple cols:
     df.sort_values("size", ascending = False)
     df.sort_values(["name","surname"], ascending = False)
 
-Write out only values form one or multiple columns:\
+Write out only values form one or multiple columns:
 
     df["col_name"]
     df[["name", "surname"]]
