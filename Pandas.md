@@ -1,5 +1,6 @@
-Import as: `import pandas as pd`\n
-Data in dataframes. Basic operations:
+Import as: `import pandas as pd`. Pandas data is in dataframes. 
+
+Basic operations:
 
     dataframe.head() - first few rows
     df.info()   # column names, data types, are there any NaN
