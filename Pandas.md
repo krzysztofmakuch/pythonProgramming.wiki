@@ -9,9 +9,22 @@ Data in dataframes. Basic operations:
     df.columns() # column names
     df. index # cols numbers
 
+Sorting by 1 or multiple cols:
 
     df.sort_values("col_name")
     df.sort_values("col_name", ascending = False)
 
     df.sort_values("size", ascending = False)
     df.sort_values(["name","surname"], ascending = False)
+
+Write out only values form one or multiple columns:
+    df["col_name"]
+    df[["name", "surname"]]
+
+Write out data by criteria:
+
+    df[df["pieces"] > 50]    # write out only if there are more then 50 pieces
+    df[df["name"] == "Ala"]
+    df[df["date"] == "1998-12-24"]
+    df[(df["name"] == "Ala") & df["date"] == "1998-12-24"]    # kilka kryteriów
+
