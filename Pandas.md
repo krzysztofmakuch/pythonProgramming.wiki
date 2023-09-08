@@ -1,4 +1,4 @@
-Import as: `import pandas as pd`
+Import as: `import pandas as pd`\n
 Data in dataframes. Basic operations:
 
     dataframe.head() - first few rows
