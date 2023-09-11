@@ -41,4 +41,6 @@ Adding new column:
 
 Column operations:
 
+    df.sort_values(
+
 
