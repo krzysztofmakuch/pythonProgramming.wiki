@@ -39,8 +39,11 @@ Adding new column:
     df["new_col"] = df["some_col"]
     df["BMI"] = df["weight"]/df["height"]
 
-Column operations:
+Column operations (basic):
 
-    df.sort_values(
+    df.sort_values('colname', ascending=True)    # 
+    df.drop_duplicates(subset='colname',keep='first')    # keep first/last/False
+
+If series not df, no arguments in brackets for drop_duplicates.
 
 
