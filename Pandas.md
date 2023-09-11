@@ -31,6 +31,9 @@ Write out data by criteria:
     df[(df["name"] == "Ala") & df["date"] == "1998-12-24"]    # multiple criteria, several col.
     df[df["color"].isin(["red","black"])]    # multiple criteria, 1 col.
 
+    df.iloc(:,:5)    # kolumny od 0 do 5
+    df.iloc(1:4, 3:8)    # wiersze od 2 do 4, kolumny od 4 do 8
+
 Adding new column:
 
     df["new_col"] = df["some_col"]
