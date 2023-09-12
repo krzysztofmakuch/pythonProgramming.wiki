@@ -6,5 +6,6 @@ It is possible to extrapolate some data from the df:
 Methods: 
     
     mean() 
-    agg() 
-    count() size()     #counts number of occurence without NaN or with NaN
+    count() size()     #counts number of occurrences without NaN or with NaN
+    agg()     # allows to use users functions
+
